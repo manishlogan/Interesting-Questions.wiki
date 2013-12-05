@@ -25,3 +25,7 @@
 13) If I have a DB connection, and I want that everytime a new connection should be used, how can I achieve that?
 
 14) What will happen if I define scope of above connection as request and how it will; be different from prototype?
+
+15) How to handle OutOfMemoryError?
+
+16) If system is running out of memory, will system enforce execution of Garbage collector to free some memory?
