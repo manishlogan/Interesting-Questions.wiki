@@ -29,3 +29,7 @@
 15) How to handle OutOfMemoryError?
 
 16) If system is running out of memory, will system enforce execution of Garbage collector to free some memory?
+
+17) What is dependeny injection?
+
+18) What are various types of Dependency injections in Spring?
