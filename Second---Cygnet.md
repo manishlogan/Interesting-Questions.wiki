@@ -51,3 +51,33 @@ b) ""
 15) Can we override service method of Servlet?
 
 16) How does servlet identifies whether the request is get or post?
+
+17) Can we have a constructor in an Abstract class? If yes, then why we can't instantiate them? If No, then why no?
+
+18) What will be output of this code:
+public class A{
+   public A(){
+    System.out.println("in constructor");
+    this(1);
+    }
+
+    public A(int a){
+      System.out.println(a);
+    }
+}
+
+19) What will be output of this program:
+class A{
+ public A(){
+   this();
+}
+}
+
+20) Can we write the below code?
+public class A{
+   public A(){
+   }
+
+   public int A(){
+   }
+}
