@@ -81,3 +81,17 @@ public class A{
    public int A(){
    }
 }
+
+21) We have a class Employee as below:
+
+public class Employee{
+   int age;
+   String firstName;
+   String lastName;
+}
+
+We store 10 objects of this class in ArrayList. How can we sort them with in order of their increasing age?
+
+22) Which function of Comparable interface is used to compare 2 objects?
+
+23) What is difference between Comparable and Comparator interface?
