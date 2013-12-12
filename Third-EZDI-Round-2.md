@@ -1,4 +1,5 @@
-1) What is HATEOS in REST?
+1) What is HATEOAS in REST?
+HATEOAS is a constraint of the REST application architecture. In HATEOAS, when client makes a request to server, then the server does not only return the data asked by the client, but also sends relevant URLs for other operations that the client might perform on the received data. This is specially helpful if the REST API is modified independently, as it removes the need to mention all the specifications on a website or a document, and hence provides more dynamicity in terms of changes. Please refer to printout for more details.
 
 2) REST is stateless, how security is maintained in REST then?
 
