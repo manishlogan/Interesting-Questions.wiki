@@ -73,4 +73,20 @@
 
 25) What happens when a new object is created?
 
-26) 
+26) What is factory pattern?
+
+27) How is BeanFactory used in Spring?
+
+28) When are objects created in Spring?
+
+29) What are advantages and dis-advantages of ArrayList?
+
+30) What is difference between Comparable or Comparator?
+
+31) How many objects are taken as parameter for Comparable interface?
+
+32) If I want to add a Custom object as key to map, what should be done?
+
+33) If I insert 5 objects in map, and then iterate it 3 times, what will be output?
+
+34) Why order is not maintained in Map?
