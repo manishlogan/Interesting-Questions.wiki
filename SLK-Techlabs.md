@@ -71,4 +71,6 @@
 
 24) If I want to forcefully logout a user, how can that be done?
 
-25) 
+25) What happens when a new object is created?
+
+26) 
