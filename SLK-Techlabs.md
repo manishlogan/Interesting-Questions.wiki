@@ -90,3 +90,13 @@
 33) If I insert 5 objects in map, and then iterate it 3 times, what will be output?
 
 34) Why order is not maintained in Map?
+
+35) What is difference between REST and SOAP?
+
+36) What is Mem-Cache?
+
+37) How is data stored in Mem-cache?
+
+38) How to make sure that data in mem-cache is always updated?
+
+39) What is apache Lucene?
