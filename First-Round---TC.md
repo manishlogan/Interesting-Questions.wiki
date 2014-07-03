@@ -52,3 +52,13 @@ void funB() throws Exception2?
 20) Do we need to use synchronized block or will a synchronized function will do as well?
 
 21) Why shouldn't we synchronize the static method?
+
+22) What other design patterns have you worked on?
+
+23) How to configure error page in a web application?
+
+24) How to configure an error page in JSF?
+
+25) What is a managed beans life cycle in JSF?
+
+26) How do we configure myBatis in application?
