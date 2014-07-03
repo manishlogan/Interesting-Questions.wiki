@@ -62,3 +62,9 @@ void funB() throws Exception2?
 25) What is a managed beans life cycle in JSF?
 
 26) How do we configure myBatis in application?
+
+27) What are the various scopes in Spring?
+
+28) What is difference between a singleton and prototype scope?
+
+29) Whats the default scope of a bean in Spring?
