@@ -68,3 +68,7 @@ void funB() throws Exception2?
 28) What is difference between a singleton and prototype scope?
 
 29) Whats the default scope of a bean in Spring?
+
+30) What are different types of DI in Spring?
+
+31) What is the difference between setter and Constructor DI in Spring?
