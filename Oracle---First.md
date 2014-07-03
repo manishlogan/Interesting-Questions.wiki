@@ -29,7 +29,7 @@
 15) How can we make a class Immutable?
 
 16) Write a SQL query for the below scenario:
+
 We have an Employee table having following fields: EmpID, Location, ManagerID.
 
 Write a query to return all employees whose managers are not at the same location as they are.
-
