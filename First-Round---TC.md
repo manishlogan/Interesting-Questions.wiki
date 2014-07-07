@@ -78,3 +78,7 @@ void funB() throws Exception2?
 33) Which classes in Java provides enumerator?
 
 34) what is difference between hashtable and hashmap?
+
+35) When should we use comparator and comparable interfaces?
+
+36) What function is used to compare in the above two interfaces?
