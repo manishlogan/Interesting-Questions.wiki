@@ -72,3 +72,9 @@ void funB() throws Exception2?
 30) What are different types of DI in Spring?
 
 31) What is the difference between setter and Constructor DI in Spring?
+
+32) What is the difference between iterator and enumerator?
+
+33) Which classes in Java provides enumerator?
+
+34) what is difference between hashtable and hashmap?
