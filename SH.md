@@ -94,3 +94,5 @@ try{
 42) Why do we need checked exceptions?
 
 43) What's the purpose of providing unchecked exceptions?
+
+44) When we pass array as an argument in a function, is it pass by value, or pass by reference? Why?
