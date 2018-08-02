@@ -1,0 +1,33 @@
+- What is a closure
+- How does this work in JS
+- How does angular JS boots up 
+- If you have two directives as same DOM hiearchy, how will you pass data between them?
+- Which of the 3 methods that you mentioned will be best
+- How to run a piece of code on server startup
+- what are interceptors
+- What is the process that you follow for deliverables?
+- Have you ever lead a team.
+- What was the size of the team
+- Do you do code review
+- What are the top things you look for in a code review
+- Have you worked on writing test cases on JS
+- if you have to draw a graph on UI, having 100K points, and then you decide that it is better to merge 1000 pts into one and plot it on graph. 
+Where will you do the computation? On the UI side or the backend side?
+
+Java
+- Introduce yourself
+- Explain a java project you've worked on
+- How is map data reporesented in JSON
+- How did you handle authentication and authorisation in REST
+- Have you used any libraries for authentication and authorisation
+- What HTTP codes are you aware about
+- Difference between 401 and 403
+- Difference between applicationContext and beanfactory
+- Can we load ApplicationContext inside main method? How?
+- if we are autowiring using byType and two beans are of same type, what will happen?
+- How to resolve that? Read @Qualifiers
+- Do you know what is Class loader?
+- What are different types of memories in JVM
+- Can we override Final method?
+- Can we override static method
+- What design patterns have you worked upon?
