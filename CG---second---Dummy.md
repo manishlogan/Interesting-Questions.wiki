@@ -19,3 +19,5 @@ Difference between Request Param and path Variable?
 What are different types of Beans in Spring?
 
 If two beans of same type are created in spring, then what will happen when we autowire them?
+
+How does Spring change JSON to Object and Object to JSON.
