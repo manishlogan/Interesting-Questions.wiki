@@ -21,3 +21,11 @@ What are different types of Beans in Spring?
 If two beans of same type are created in spring, then what will happen when we autowire them?
 
 How does Spring change JSON to Object and Object to JSON.
+
+When does Java throws ConcurrentModificationException?
+
+How will you remove three objects from a list?
+
+What is ConcurrentHashMap?
+
+Does ConcurrentHashMap synchronizes only while writing or does it synchronize during read operations as well.
