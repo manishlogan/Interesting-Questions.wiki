@@ -4,6 +4,9 @@
 - If I don't want to serialize a variable, then what can be done.
 - What is serializable interface?
 - Is there any other way by which we can serialize other than using serializable interface?
+- What is serial Version.
+- If for an object, client and server has two different serial version ID's, what will happen?
+- When is serial version ID changed.
 - How does Garbage Collector works?
 - Have you heard about Mark and Sweep method?
 - Can we ask system to run Garbage collector?
