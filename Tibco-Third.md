@@ -1,0 +1,6 @@
+- Tell me about one task that you have done that you have enjoyed?
+- If we have to implement our own cache for users, how will you go about it?
+- I want to remove users when they are not active for 3 minutes, how wll you handle that?
+- What functions will be there in the cache class that you will create?
+- If you have a linked list, and have to find it's middle note, how will you do so?
+- If you are given an array having numbers 1-n, and few numbers are duplicates, how will you find duplicate elements without using collections API
