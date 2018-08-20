@@ -19,6 +19,7 @@
 - How will you override HashCode and equals for an object?
 - How does Insertion works in a Map?
 - What is default size of a map.
+- Is Map.Entry a class or an interface?
 - What is wait in thread?
 - what does notify do?
 - What if more than one thread is waiting for the thread?
