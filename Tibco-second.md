@@ -1,0 +1,30 @@
+- What is serialization
+- What is deserialization
+- How can you make a class serializable
+- If I don't want to serialize a variable, then what can be done.
+- What is serializable interface?
+- Is there any other way by which we can serialize other than using serializable interface?
+- How does Garbage Collector works?
+- Have you heard about Mark and Sweep method?
+- Can we ask system to run Garbage collector?
+- If I want to release a DB connection, then I will write it in finally or finalize?
+- Can we explicitly ask Garbage collector to collect an object?
+- What is JVM's architecture
+- What is Spring?
+- What is the lifecycle of Spring
+- What are the different types of Bean scopes in spring
+- Can you show how to write a bean configuration in Spring
+- What is difference between the various scopes in Spring
+- What is Spring beans lifecycle
+- Are you aware about lifecycle callbacks?
+- What is the lifecycle of Spring MVC
+- What is Agile?
+- What is a Sprint?
+- What is SDLC?
+- If an error comes on prod, how do you proceed to fix it?
+- If you  cannot reproduce the error, then what do you do?
+- Even after call with QA and client, if you cannot reproduce the error, what will you do?
+- Can we enable debug mode in tomcat?
+- How will you create preprod environment? 
+- Have you created your custom exception in Java?
+- What if we have multiple error codes, how will you handle that?
