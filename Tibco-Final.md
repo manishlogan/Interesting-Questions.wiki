@@ -14,3 +14,4 @@
 - Have you worked on DB's
 - In your application, how do you connect to DB.
 - If a request comes to create or access a record in DB, how will you write the application.
+- What if we reduce heap memory in Java? What will be the consequences other than OutOfMemoryError?
