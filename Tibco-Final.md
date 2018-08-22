@@ -1,0 +1,16 @@
+- Do you know how classloaders work in Java
+- What are the different types of classloaders
+- How does Garbage collection works in Java
+- Have you worked on Multi-threading
+- If you are given a String, can you suggest logic of how will you identify the biggest palindrome that is present in the string?
+- Will you be comfortable working for a product based company? As it is much different than service based industry.
+- If you have to work on a product, how will you approach it.
+- What are your roles and responsibilities in current project.
+- Explain your last 2 projects.
+- How will you debug an issue?
+- What part of software engineering do you enjoy the most.
+- Which part of your job you do not enjoy a lot.
+- What part would you like to focus more on.
+- Have you worked on DB's
+- In your application, how do you connect to DB.
+- If a request comes to create or access a record in DB, how will you write the application.
