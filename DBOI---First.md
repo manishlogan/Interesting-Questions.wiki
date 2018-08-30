@@ -12,3 +12,8 @@
 - If 1 department can have multiple employees, and 1 employee can belong to multiple departments, how will you create a table for this.
 - I want to list all the employees along with the departments that they belong to. It is possible that some employees might not have departments and there might be new departments without employees. I still want to see details of such employees and departments.
 - Find the highest salary per department.
+- What design patterns do you know?
+- Can you write a Singleton Class?
+- I can create a sub class and break the singleton pattern, can you fix that?
+- What about Clone?
+- How does JVM knows that class is implementing Cloneable or not?
