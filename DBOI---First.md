@@ -1,0 +1,14 @@
+- Write a program to sort an array.
+- Can we swap two numbers without using a third variable
+- If we want to sort array using Java API's, how can we do that?
+- Do we need to do anything specific to sort a collection?
+- When will you use comparable and when will you prefer Comparator?
+- How will you make a rest call in Angular?
+- What are these callbacks?
+- How will you create this REST API on server using Spring?
+- What If I want to pass Request params to this API?
+- Why Angular?
+- Two tables are there, employee and department. What is the cardinality in the tables?
+- If 1 department can have multiple employees, and 1 employee can belong to multiple departments, how will you create a table for this.
+- I want to list all the employees along with the departments that they belong to. It is possible that some employees might not have departments and there might be new departments without employees. I still want to see details of such employees and departments.
+- Find the highest salary per department.
