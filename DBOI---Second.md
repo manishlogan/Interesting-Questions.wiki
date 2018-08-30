@@ -1,0 +1,7 @@
+- How comfortable are you with Java 8?
+- What is default method?
+- Why is default method required?
+- What is a lamda expression?
+- Why are Lamda expressions introduced?
+- What have you tried learning in last 3 months?
+- If you have an employee table which has list of employees and their salaries, then find out employee with 2nd highest salary.
