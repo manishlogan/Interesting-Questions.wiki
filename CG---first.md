@@ -1,6 +1,8 @@
 What is static in java?
-If a class has a static block and then main, both having sysout, in what orders items will be printed.
+
+Q. If a class has a static block and then main, both having sysout, in what orders items will be printed.
 If static block is normal block, then what will happen 
+A. Static block will be executed first, then main. Normal block will never be executed.
 
 What collections have you used?
 When will you use set, list and map.
